@@ -1,37 +1,38 @@
-`timescale 1ns / 1ps
 
 module tb;
 
-    reg clk;
-    reg rst;
-    wire pulse_out;
-  
-    pulse_gen dut (
+    reg clk, rst;
+    wire pulse1, pulse2, pulse3;
+
+    pulse_generator #(3,8) dut1 (
         .clk(clk),
         .rst(rst),
-        .pulse_out(pulse_out)
+        .pulse_out(pulse1)
     );
+
+    pulse_generator #(2,6) dut2 (
+        .clk(clk),
+        .rst(rst),
+        .pulse_out(pulse2)
+    );
+
+    pulse_generator #(5,10) dut3 (
+        .clk(clk),
+        .rst(rst),
+        .pulse_out(pulse3)
+    );
+
+    always #5 clk = ~clk;
 
     initial begin
         clk = 0;
-        forever #5 clk = ~clk;
-    end
-
-    initial begin
-        $dumpfile("pulse_gen.vcd");
-        $dumpvars(0, tb);
-
         rst = 1;
-        #20;
 
+        #20;
         rst = 0;
 
-        #200;
+        #500;
         $finish;
-    end
-
-    initial begin
-        $monitor("Time=%0t | rst=%b | pulse_out=%b", $time, rst, pulse_out);
     end
 
 endmodule
