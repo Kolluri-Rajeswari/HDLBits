@@ -1,4 +1,4 @@
-module counter15 (
+module counter_15 (
     input clk,
     input reset,      // Synchronous active-high reset
     output [3:0] q);
