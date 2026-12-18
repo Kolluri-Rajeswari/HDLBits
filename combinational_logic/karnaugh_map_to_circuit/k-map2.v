@@ -1,4 +1,4 @@
-module top_module (
+module k_map2 (
     input [4:1] x,
     output f
 );

@@ -1,4 +1,4 @@
-module top_module (
+module more_replication (
     input a, b, c, d, e,
     output [24:0] out 
 );

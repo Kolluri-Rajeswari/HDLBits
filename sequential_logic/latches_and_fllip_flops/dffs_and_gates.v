@@ -1,4 +1,4 @@
-module top_module (
+module dffs_and_gates (
     input clk,
     input x,
     output z

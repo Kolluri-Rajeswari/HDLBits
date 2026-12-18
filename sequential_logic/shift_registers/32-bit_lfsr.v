@@ -1,4 +1,4 @@
-module top_module(
+module thirty_two_bit_lfsr(
     input clk,
     input reset,    // Active-high synchronous reset to 32'h1
     output reg [31:0] q

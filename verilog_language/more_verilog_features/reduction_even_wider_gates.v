@@ -1,4 +1,4 @@
-module top_module( 
+module reduction_even_wider_gates( 
     input [99:0] in,
     output out_and,
     output out_or,

@@ -1,4 +1,4 @@
-module top_module (
+module dff_with_sr (
     input clk,
     input d, 
     input r,   // synchronous reset

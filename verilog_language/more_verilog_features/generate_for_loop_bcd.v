@@ -1,4 +1,4 @@
-module top_module( 
+module generate_for_loop_bcd( 
     input [399:0] a, b,
     input cin,
     output cout,

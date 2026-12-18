@@ -1,4 +1,4 @@
-module top_module( 
+module mux2to1( 
     input a, b, sel,
     output reg out ); 
 	//assign out = sel ? b : a;

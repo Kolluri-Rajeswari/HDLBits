@@ -1,4 +1,4 @@
-module top_module(
+module five_bit_lfsr(
     input clk,
     input reset,    // Active-high synchronous reset to 5'h1
     output reg [4:0] q

@@ -1,4 +1,4 @@
-module top_module ( );
+module clock ( );
 
     reg clk;
 

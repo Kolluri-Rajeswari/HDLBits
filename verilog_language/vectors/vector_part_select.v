@@ -1,4 +1,4 @@
-module top_module( 
+module vector_part_select( 
     input [31:0] in,
     output [31:0] out 
 );

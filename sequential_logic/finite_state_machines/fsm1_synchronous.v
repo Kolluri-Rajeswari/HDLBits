@@ -1,5 +1,5 @@
 // Note the Verilog-1995 module declaration syntax here:
-module top_module(clk, reset, in, out);
+module fsm1_synchronous(clk, reset, in, out);
     input clk;
     input reset;    // Synchronous reset to state B
     input in;

@@ -1,4 +1,4 @@
-module top_module(
+module left_or_right_rotate(
     input clk,
     input load,
     input [1:0] ena,

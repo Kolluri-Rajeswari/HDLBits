@@ -1,4 +1,4 @@
-module top_module( 
+module four_wires( 
     input a,b,c,
     output w,x,y,z );
     

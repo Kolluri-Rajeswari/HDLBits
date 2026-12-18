@@ -1,4 +1,4 @@
-module top_module(
+module left_or_right_arithmetic_shift_by_1_or_8(
     input clk,
     input load,
     input ena,

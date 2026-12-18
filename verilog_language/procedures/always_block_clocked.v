@@ -1,5 +1,5 @@
 // synthesis verilog_input_version verilog_2001
-module top_module(
+module always_block_clocked(
     input clk,
     input a,
     input b,

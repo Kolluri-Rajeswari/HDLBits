@@ -1,4 +1,4 @@
-module top_module (
+module two_gates (
     input in1,
     input in2,
     input in3,

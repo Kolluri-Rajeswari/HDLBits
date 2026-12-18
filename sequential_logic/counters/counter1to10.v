@@ -1,4 +1,4 @@
-module top_module (
+module counter1to10 (
     input clk,
     input reset,
     output [3:0] q);

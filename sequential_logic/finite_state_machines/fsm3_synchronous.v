@@ -1,4 +1,4 @@
-module top_module(
+module fsm3_synchronous(
     input clk,
     input in,
     input reset,

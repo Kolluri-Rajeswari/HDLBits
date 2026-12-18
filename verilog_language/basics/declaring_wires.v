@@ -1,5 +1,5 @@
 `default_nettype none
-module top_module(
+module declaring_wires(
     input a,
     input b,
     input c,

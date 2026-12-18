@@ -1,4 +1,4 @@
-module top_module(
+module fsm2_synchronous(
     input clk,
     input reset,   // Synchronous reset to OFF
     input j,

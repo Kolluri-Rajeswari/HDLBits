@@ -1,4 +1,4 @@
-module top_module ( output reg A, output reg B );
+module testbench1 ( output reg A, output reg B );
     
 
     // generate input patterns here

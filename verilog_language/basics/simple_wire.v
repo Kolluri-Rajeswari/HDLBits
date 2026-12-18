@@ -1,4 +1,4 @@
-module top_module(
+module simple_wire(
     input [31:0] a,
     input [31:0] b,
     input sub,

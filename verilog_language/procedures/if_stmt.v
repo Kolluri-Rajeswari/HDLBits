@@ -1,5 +1,5 @@
 // synthesis verilog_input_version verilog_2001
-module top_module(
+module if_stmt(
     input a,
     input b,
     input sel_b1,

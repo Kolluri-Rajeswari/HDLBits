@@ -1,5 +1,5 @@
 // synthesis verilog_input_version verilog_2001
-module top_module (
+module if_stmt_latches (
     input      cpu_overheated,
     output reg shut_off_computer,
     input      arrived,

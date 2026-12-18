@@ -16,7 +16,7 @@ module bcd_digit (
     end
 endmodule
 
-module top_module (
+module four_digit_decimal_counter (
     input clk,
     input reset,   // Synchronous active-high reset
     output [3:1] ena,

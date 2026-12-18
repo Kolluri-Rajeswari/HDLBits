@@ -1,4 +1,4 @@
-module top_module (
+module combinationa_for_loop_reverse (
     input [99:0] in,
     output reg [99:0] out
 );

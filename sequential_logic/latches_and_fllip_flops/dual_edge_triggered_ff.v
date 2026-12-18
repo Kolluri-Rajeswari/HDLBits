@@ -1,4 +1,4 @@
-module top_module (
+module dual_edge_triggered_ff (
     input clk,
     input d,
     output q

@@ -1,4 +1,4 @@
-module top_module ( 
+module connecting_ports_by_name ( 
     input a, 
     input b, 
     input c,

@@ -1,4 +1,4 @@
-module top_module (
+module mealy_101 (
     input clk,
     input aresetn,    // Asynchronous active-low reset
     input x,

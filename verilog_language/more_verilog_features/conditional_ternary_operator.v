@@ -1,4 +1,4 @@
-module top_module (
+module conditional_ternary_operator (
     input [7:0] a, b, c, d,
     output [7:0] min
 );

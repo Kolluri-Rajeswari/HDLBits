@@ -1,4 +1,4 @@
-module top_module (
+module dff_with_ar (
     input clk,
     input d, 
     input ar,   // asynchronous reset

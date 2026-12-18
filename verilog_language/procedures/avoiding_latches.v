@@ -1,5 +1,5 @@
 // synthesis verilog_input_version verilog_2001
-module top_module (
+module avoiding_latches (
     input [15:0] scancode,
     output reg left,
     output reg down,

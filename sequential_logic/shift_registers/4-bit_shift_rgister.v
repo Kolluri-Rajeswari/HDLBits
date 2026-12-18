@@ -1,4 +1,4 @@
-module top_module(
+module four_bit_shift_rgister(
     input clk,
     input areset,  // async active-high reset to zero
     input load,

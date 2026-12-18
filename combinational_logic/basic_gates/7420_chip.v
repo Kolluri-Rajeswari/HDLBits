@@ -1,4 +1,4 @@
-module top_module ( 
+module seven_four_two_zero_chip ( 
     input p1a, p1b, p1c, p1d,
     output p1y,
     input p2a, p2b, p2c, p2d,

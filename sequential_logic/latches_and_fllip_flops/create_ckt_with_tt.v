@@ -1,4 +1,4 @@
-module top_module (
+module create_ckt_with_tt (
     input clk,
     input j,
     input k,

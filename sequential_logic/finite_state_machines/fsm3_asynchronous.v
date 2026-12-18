@@ -1,4 +1,4 @@
-module top_module(
+module fsm3_asynchronous(
     input clk,
     input in,
     input areset,

@@ -1,4 +1,4 @@
-module top_module();
+module and_gate();
     
     reg [1:0] in;
     wire      out;

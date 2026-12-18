@@ -1,4 +1,4 @@
-module top_module (
+module dlatch (
     input d, 
     input ena,
     output reg q

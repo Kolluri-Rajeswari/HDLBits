@@ -1,4 +1,4 @@
-module top_module( 
+module half_adder( 
     input a, b,
     output cout, sum );
 	assign sum = a ^ b;

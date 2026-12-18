@@ -1,4 +1,4 @@
-module top_module (
+module dff_gate (
     input clk,
     input in, 
     output out);

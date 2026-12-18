@@ -1,4 +1,4 @@
-module top_module (
+module mux_dff1 (
     input clk,
     input w, R, E, L,
     output reg Q

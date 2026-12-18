@@ -1,4 +1,4 @@
-module top_module (
+module dff_with_reset_value (
     input clk,
     input reset,
     input [7:0] d,

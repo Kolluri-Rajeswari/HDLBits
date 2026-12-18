@@ -1,4 +1,4 @@
-module top_module (
+module gate_and_vectors (
     input [3:0] in,
     output [2:0] out_both,
     output [3:1] out_any,

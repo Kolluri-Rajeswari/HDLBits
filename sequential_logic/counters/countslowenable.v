@@ -1,4 +1,4 @@
-module top_module (
+module countslowenable (
     input clk,
     input slowena,
     input reset,

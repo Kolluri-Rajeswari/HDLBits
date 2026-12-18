@@ -1,4 +1,4 @@
-module top_module( 
+module more_logic_gates( 
     input a, b,
     output out_and,
     output out_or,

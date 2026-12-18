@@ -1,4 +1,4 @@
-module top_module (
+module thermostat (
     input too_cold,
     input too_hot,
     input mode,

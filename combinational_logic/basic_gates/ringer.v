@@ -1,4 +1,4 @@
-module top_module (
+module ringer (
     input ring,
     input vibrate_mode,
     output ringer,       // Make sound

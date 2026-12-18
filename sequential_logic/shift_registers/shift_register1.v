@@ -1,4 +1,4 @@
-module top_module (
+module shift_register1 (
     input clk,
     input resetn,   // synchronous reset
     input in,

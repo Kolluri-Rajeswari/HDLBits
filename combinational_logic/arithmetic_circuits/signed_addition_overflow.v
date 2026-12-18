@@ -1,4 +1,4 @@
-module top_module (
+module signed_addition_overflow (
     input [7:0] a,
     input [7:0] b,
     output [7:0] s,

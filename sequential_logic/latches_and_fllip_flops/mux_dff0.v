@@ -1,4 +1,4 @@
-module top_module (
+module mux_dff0 (
 	input clk,
 	input L,
 	input r_in,

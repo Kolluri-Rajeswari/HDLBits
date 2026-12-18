@@ -1,5 +1,5 @@
 // synthesis verilog_input_version verilog_2001
-module top_module (
+module priority_encoder_with_casez (
     input [7:0] in,
     output reg [2:0] pos );
     

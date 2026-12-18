@@ -1,4 +1,4 @@
-module top_module (
+module nor_gate (
     input in1,
     input in2,
     output out);

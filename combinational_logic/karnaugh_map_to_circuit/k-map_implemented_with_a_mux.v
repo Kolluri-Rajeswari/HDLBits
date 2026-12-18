@@ -1,4 +1,4 @@
-module top_module (
+module k_map_implemented_with_a_mux (
     input c,
     input d,
     output [3:0] mux_in

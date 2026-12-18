@@ -1,4 +1,4 @@
-module top_module();
+module testbench2();
     
     reg       clk;
     reg       in;

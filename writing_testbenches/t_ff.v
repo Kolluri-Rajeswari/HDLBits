@@ -1,4 +1,4 @@
-module top_module ();
+module t_ff ();
 
     reg clk;
     reg reset;

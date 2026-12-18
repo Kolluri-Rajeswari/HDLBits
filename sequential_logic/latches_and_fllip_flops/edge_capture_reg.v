@@ -1,4 +1,4 @@
-module top_module (
+module edge_capture_reg (
     input clk,
     input reset,
     input [31:0] in,

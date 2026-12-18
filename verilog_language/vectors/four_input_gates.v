@@ -1,4 +1,4 @@
-module top_module( 
+module four_input_gates( 
     input [3:0] in,
     output out_and,
     output out_or,

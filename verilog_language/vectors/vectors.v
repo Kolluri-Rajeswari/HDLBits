@@ -1,4 +1,4 @@
-module top_module ( 
+module vectors ( 
     input wire [2:0] vec,
     output wire [2:0] outv,
     output wire o2,

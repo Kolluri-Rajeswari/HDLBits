@@ -1,4 +1,4 @@
-module top_module(
+module three_variable(
     input a,
     input b,
     input c,

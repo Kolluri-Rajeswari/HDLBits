@@ -1,4 +1,4 @@
-module top_module( 
+module adder_100( 
     input [99:0] a, b,
     input cin,
     output cout,
@@ -29,7 +29,7 @@ module fa(
     assign cout = (a & b) | (b & cin) | (a & cin);
 endmodule
 
-/*module top_module( 
+/*module adder_100( 
     input [99:0] a, b,
     input cin,
     output cout,

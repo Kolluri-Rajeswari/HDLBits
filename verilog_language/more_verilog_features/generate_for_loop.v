@@ -1,4 +1,4 @@
-module top_module( 
+module generate_for_loop( 
     input [99:0] a, b,
     input cin,
     output [99:0] cout,

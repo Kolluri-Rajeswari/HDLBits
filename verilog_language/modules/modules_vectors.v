@@ -1,4 +1,4 @@
-module top_module ( 
+module modules_vectors ( 
     input clk, 
     input [7:0] d, 
     input [1:0] sel, 

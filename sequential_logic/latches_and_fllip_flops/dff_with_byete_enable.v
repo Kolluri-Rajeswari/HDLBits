@@ -1,4 +1,4 @@
-module top_module (
+module dff_with_byete_enable (
     input clk,
     input resetn,
     input [1:0] byteena,

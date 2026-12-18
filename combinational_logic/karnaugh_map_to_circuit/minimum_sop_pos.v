@@ -1,4 +1,4 @@
-module top_module (
+module minimum_sop_pos (
     input a,
     input b,
     input c,

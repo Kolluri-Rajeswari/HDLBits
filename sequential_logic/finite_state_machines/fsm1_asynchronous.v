@@ -1,4 +1,4 @@
-module top_module(
+module fsm1_asynchronous(
     input clk,
     input areset,    // Asynchronous reset to state B
     input in,

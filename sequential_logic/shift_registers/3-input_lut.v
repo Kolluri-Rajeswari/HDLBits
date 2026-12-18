@@ -1,4 +1,4 @@
-module top_module (
+module three_input_lut (
     input clk,
     input enable,
     input S,

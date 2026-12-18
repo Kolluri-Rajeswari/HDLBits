@@ -1,4 +1,4 @@
-module top_module (
+module module_fadd (
     input [31:0] a,
     input [31:0] b,
     output [31:0] sum

@@ -1,4 +1,4 @@
-module top_module(
+module fsm2_asynchronous(
     input clk,
     input areset,    // Asynchronous reset to OFF
     input j,

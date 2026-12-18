@@ -1,4 +1,4 @@
-module top_module (
+module dff8 (
     input clk,
     input [7:0] d,
     output [7:0] q

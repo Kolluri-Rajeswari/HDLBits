@@ -1,4 +1,4 @@
-module top_module( 
+module three_bit_binary_adder( 
     input [2:0] a, b,
     input cin,
     output [2:0] cout,

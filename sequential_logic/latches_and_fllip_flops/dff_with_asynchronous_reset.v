@@ -1,4 +1,4 @@
-module top_module (
+module dff_with_asynchronous_reset (
     input clk,
     input areset,   // active high asynchronous reset
     input [7:0] d,
