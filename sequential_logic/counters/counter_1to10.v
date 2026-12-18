@@ -1,4 +1,4 @@
-module counter1to10 (
+module counter_1to10 (
     input clk,
     input reset,
     output [3:0] q);
