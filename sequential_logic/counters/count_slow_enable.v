@@ -1,4 +1,4 @@
-module countslowenable (
+module count_slow_enable (
     input clk,
     input slowena,
     input reset,
