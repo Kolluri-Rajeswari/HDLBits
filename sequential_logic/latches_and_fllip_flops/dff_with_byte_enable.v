@@ -1,4 +1,4 @@
-module dff_with_byete_enable (
+module dff_with_byte_enable (
     input clk,
     input resetn,
     input [1:0] byteena,
