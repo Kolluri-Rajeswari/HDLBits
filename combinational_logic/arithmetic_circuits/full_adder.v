@@ -4,3 +4,4 @@ module full_adder(
 	assign sum  = a ^ b ^ cin;
     assign cout = (a & b) | (b & cin) | (a & cin);
 endmodule
+
