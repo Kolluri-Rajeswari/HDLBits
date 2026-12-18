@@ -1,4 +1,4 @@
-module counter1000 (
+module counter_1000 (
     input clk,
     input reset,
     output OneHertz,
