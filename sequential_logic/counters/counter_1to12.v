@@ -1,4 +1,4 @@
-module counter1to12 (
+module counter_1to12 (
     input clk,
     input reset,
     input enable,
